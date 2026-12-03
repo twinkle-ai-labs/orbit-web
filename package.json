@@ -1,0 +1,9 @@
+{
+  "name": "orbit-web",
+  "private": true,
+  "type": "module",
+  "description": "Twinkle AI Labs 웹 사이트들이 서브모듈로 받는 공통 모듈",
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.ts\""
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "ko": {
+    "home": "홈",
+    "apps": "앱",
+    "music": "음악",
+    "design": "디자인 시스템",
+    "blog": "블로그",
+    "terms": "약관"
+  },
+  "en": {
+    "home": "Home",
+    "apps": "Apps",
+    "music": "Music",
+    "design": "Design system",
+    "blog": "Blog",
+    "terms": "Terms"
+  },
+  "ja": {
+    "home": "ホーム",
+    "apps": "アプリ",
+    "music": "音楽",
+    "design": "デザインシステム",
+    "blog": "ブログ",
+    "terms": "規約"
+  },
+  "zh-CN": {
+    "home": "首页",
+    "apps": "应用",
+    "music": "音乐",
+    "design": "设计系统",
+    "blog": "博客",
+    "terms": "条款"
+  },
+  "zh-TW": {
+    "home": "首頁",
+    "apps": "應用程式",
+    "music": "音樂",
+    "design": "設計系統",
+    "blog": "部落格",
+    "terms": "條款"
+  },
+  "es": {
+    "home": "Inicio",
+    "apps": "Apps",
+    "music": "Música",
+    "design": "Sistema de diseño",
+    "blog": "Blog",
+    "terms": "Términos"
+  },
+  "de": {
+    "home": "Start",
+    "apps": "Apps",
+    "music": "Musik",
+    "design": "Designsystem",
+    "blog": "Blog",
+    "terms": "Nutzungsbedingungen"
+  },
+  "fr": {
+    "home": "Accueil",
+    "apps": "Applications",
+    "music": "Musique",
+    "design": "Système de design",
+    "blog": "Blog",
+    "terms": "Conditions d’utilisation"
+  },
+  "it": {
+    "home": "Home",
+    "apps": "App",
+    "music": "Musica",
+    "design": "Sistema di design",
+    "blog": "Blog",
+    "terms": "Termini"
+  },
+  "pt-BR": {
+    "home": "Início",
+    "apps": "Apps",
+    "music": "Música",
+    "design": "Sistema de design",
+    "blog": "Blog",
+    "terms": "Termos"
+  },
+  "id": {
+    "home": "Beranda",
+    "apps": "Aplikasi",
+    "music": "Musik",
+    "design": "Sistem desain",
+    "blog": "Blog",
+    "terms": "Ketentuan"
+  }
+}

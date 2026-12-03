@@ -49,7 +49,8 @@ web/orbit/
 1. 여기서 고치고 `npm test` · `npx prettier --check "src/**" "test/**"` 가 초록인지 본 뒤 `main` 에 커밋 · 민다.
 2. 받는 사이트마다 `develop` 에서 딴 가지에서 `git -C orbit fetch && git -C orbit checkout <sha>` → `git add orbit` → `chore(orbit): 핀 <sha7>` → 그 사이트의 검사(format · typecheck · test · build) → `develop` 에 `--no-ff` 로 합친다.
 3. 출시는 사이트마다 Releaser 의 일이다 — 이 저장소를 민다고 아무것도 나가지 않는다.
-4. 핀이 사이트마다 갈린 채 머물면 «따로 논다»의 새 꼴이다. 핀을 세는 검사(`.claude/checks/web-family.sh`)는 아직 없다 — 둘째 핀을 올릴 때 세운다.
+4. 핀이 사이트마다 갈린 채 머물면 «따로 논다»의 새 꼴이다. 루트의 `sh .claude/checks/web-family.sh`(커밋 훅의 `all.sh` 가 부른다)가 넷을 센다 — 여섯 사이트 `develop` 의 핀이 한 갈래인가, 그 핀이 여기 `main` 에 있고 `main` 의 `src/` 와 같은가(문서 · 시험만 고친 커밋은 세지 않는다), `src/lib/` 에 옛 사본이 되살아났나, 배포 워크플로가 `submodules: true` 로 받는가. 사이트를 더하면 그 검사의 표에도 한 줄을 더한다.
+   ↩ 첫 판(2026-12-03 아침)에는 «검사는 아직 없다 — 둘째 핀을 올릴 때 세운다»였다. 같은 날 오후에 세웠다 — 둘째 핀을 기다리면 그 사이의 갈림을 셀 것이 없다.
 
 ## 되돌린 결정
 
